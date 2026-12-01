@@ -1,6 +1,5 @@
 export const contact = {
-  phone: "+56 0 96858638",
-  whatsapp: "56996858638",
+  phone: "+56 9 96858638",
   email: "contacto.malalcuraspa@gmail.com",
   address: "Llanos de Curauma, Placilla de Peñuelas, Valparaíso.",
 };

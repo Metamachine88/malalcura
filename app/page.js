@@ -3,8 +3,9 @@ import logo from "../public/Logotipo MALALCURA negro.png";
 import { contact } from "./contact";
 import { QuoteButton, QuoteForm } from "./quote-form";
 
-const phoneHref = `tel:${contact.phone.replaceAll(" ", "")}`;
-const whatsappHref = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent("Hola, me gustaría cotizar un proyecto con Malalcura.")}`;
+const phoneDigits = contact.phone.replace(/\D/g, "");
+const phoneHref = `tel:+${phoneDigits}`;
+const whatsappHref = `https://wa.me/${phoneDigits}?text=${encodeURIComponent("Hola, me gustaría cotizar un proyecto con Malalcura.")}`;
 const navigation = [
   { href: "#termopaneles", label: "Termopaneles" },
   { href: "#servicios", label: "Servicios" },
